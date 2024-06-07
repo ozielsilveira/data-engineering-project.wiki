@@ -1,5 +1,3 @@
-# Tarefas Detalhadas
-
 ### Guilherme Santana
 
 - Escolher e configurar o banco de dados relacional.
